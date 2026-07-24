@@ -1,0 +1,23 @@
+# Build folders
+build/
+Debug/
+Release/
+
+# Executables
+*.exe
+
+# Qt DLLs
+*.dll
+
+# Qt Creator
+*.pro.user
+.qtcreator/
+
+# Generated Qt files
+moc_*
+ui_*.h
+qrc_*.cpp
+
+# Object files
+*.o
+*.obj
